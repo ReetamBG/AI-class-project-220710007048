@@ -1,4 +1,4 @@
-# AI Assignment Project
+# AI Assignment
 
 ### Name: Reetam Borgohain | Roll: 220710007048
 
